@@ -1,0 +1,8 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "anuncio", "rota": "/anuncio/21" },
+  { "nome": "massa", "rota": "/massa?op=titulo&localizar=italiana&trocar=italiana%20tipo%20moka&ids=18,19,20,21,22,23,24,25,26" },
+  { "nome": "lote", "rota": "/lotes/2" },
+  { "nome": "vincular", "rota": "/vincular" },
+  { "nome": "canais", "rota": "/canais" }
+] }
